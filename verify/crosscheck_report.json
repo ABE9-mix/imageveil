@@ -1,0 +1,1110 @@
+{
+  "dir": "F:\\deepseek\\evo\\imageveil\\testdata\\out",
+  "samples": [
+    {
+      "sample": "montage.block.nopw.veil.png",
+      "orig": "montage",
+      "mode": "block",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 2936.9254000193905,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.block.pw.veil.png",
+      "orig": "montage",
+      "mode": "block",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1633.3731999911834,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.combo.nopw.veil.png",
+      "orig": "montage",
+      "mode": "combo",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 5913.342999992892,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.combo.pw.veil.png",
+      "orig": "montage",
+      "mode": "combo",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 5005.012800014811,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.hilbert.nopw.veil.png",
+      "orig": "montage",
+      "mode": "hilbert",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 24946.976600011112,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.hilbert.pw.veil.png",
+      "orig": "montage",
+      "mode": "hilbert",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 132502.8719000111,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.morton.nopw.veil.png",
+      "orig": "montage",
+      "mode": "morton",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 22822.126799990656,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.morton.pw.veil.png",
+      "orig": "montage",
+      "mode": "morton",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 19532.21279999707,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.pixel.nopw.veil.png",
+      "orig": "montage",
+      "mode": "pixel",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 3860.026199981803,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "montage.pixel.pw.veil.png",
+      "orig": "montage",
+      "mode": "pixel",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 3137.3092999856453,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1300,
+        660
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.block.nopw.veil.png",
+      "orig": "t1x1",
+      "mode": "block",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 3.485900000669062,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.block.pw.veil.png",
+      "orig": "t1x1",
+      "mode": "block",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 75.69120000698604,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.combo.nopw.veil.png",
+      "orig": "t1x1",
+      "mode": "combo",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1.359100016998127,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.combo.pw.veil.png",
+      "orig": "t1x1",
+      "mode": "combo",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 75.52029998623766,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.hilbert.nopw.veil.png",
+      "orig": "t1x1",
+      "mode": "hilbert",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1.3915000017732382,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.hilbert.pw.veil.png",
+      "orig": "t1x1",
+      "mode": "hilbert",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 76.61230000667274,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.morton.nopw.veil.png",
+      "orig": "t1x1",
+      "mode": "morton",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 0.9131999977398664,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.morton.pw.veil.png",
+      "orig": "t1x1",
+      "mode": "morton",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 75.95969998510554,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.pixel.nopw.veil.png",
+      "orig": "t1x1",
+      "mode": "pixel",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1.572099979966879,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t1x1.pixel.pw.veil.png",
+      "orig": "t1x1",
+      "mode": "pixel",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 75.10039999033324,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        1,
+        1
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.block.nopw.veil.png",
+      "orig": "t333x217",
+      "mode": "block",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 171.07700000633486,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.block.pw.veil.png",
+      "orig": "t333x217",
+      "mode": "block",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 192.58750000153668,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.combo.nopw.veil.png",
+      "orig": "t333x217",
+      "mode": "combo",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 368.96269998396747,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.combo.pw.veil.png",
+      "orig": "t333x217",
+      "mode": "combo",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 387.64259999152273,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.hilbert.nopw.veil.png",
+      "orig": "t333x217",
+      "mode": "hilbert",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1099.0420000161976,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.hilbert.pw.veil.png",
+      "orig": "t333x217",
+      "mode": "hilbert",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1158.5098000068683,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.morton.nopw.veil.png",
+      "orig": "t333x217",
+      "mode": "morton",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1091.8491000193171,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.morton.pw.veil.png",
+      "orig": "t333x217",
+      "mode": "morton",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1101.321199996164,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.pixel.nopw.veil.png",
+      "orig": "t333x217",
+      "mode": "pixel",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 307.5620999734383,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t333x217.pixel.pw.veil.png",
+      "orig": "t333x217",
+      "mode": "pixel",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 322.14450000901707,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        333,
+        217
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.block.nopw.veil.png",
+      "orig": "t640x480",
+      "mode": "block",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 724.3612000020221,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.block.pw.veil.png",
+      "orig": "t640x480",
+      "mode": "block",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 562.540099985199,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.combo.nopw.veil.png",
+      "orig": "t640x480",
+      "mode": "combo",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1685.042400000384,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.combo.pw.veil.png",
+      "orig": "t640x480",
+      "mode": "combo",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1453.3987999893725,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.hilbert.nopw.veil.png",
+      "orig": "t640x480",
+      "mode": "hilbert",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 4878.008800005773,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.hilbert.pw.veil.png",
+      "orig": "t640x480",
+      "mode": "hilbert",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 4740.100199996959,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.morton.nopw.veil.png",
+      "orig": "t640x480",
+      "mode": "morton",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 4906.644800008507,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.morton.pw.veil.png",
+      "orig": "t640x480",
+      "mode": "morton",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 4638.010599999689,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.pixel.nopw.veil.png",
+      "orig": "t640x480",
+      "mode": "pixel",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1347.2046999959275,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t640x480.pixel.pw.veil.png",
+      "orig": "t640x480",
+      "mode": "pixel",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1214.3284999765456,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        640,
+        480
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.block.nopw.veil.png",
+      "orig": "t800x600",
+      "mode": "block",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 1146.9759999890812,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.block.pw.veil.png",
+      "orig": "t800x600",
+      "mode": "block",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 843.1922000017948,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.combo.nopw.veil.png",
+      "orig": "t800x600",
+      "mode": "combo",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 2659.316100005526,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.combo.pw.veil.png",
+      "orig": "t800x600",
+      "mode": "combo",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 2254.8681999905966,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.hilbert.nopw.veil.png",
+      "orig": "t800x600",
+      "mode": "hilbert",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 5300.217799987877,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.hilbert.pw.veil.png",
+      "orig": "t800x600",
+      "mode": "hilbert",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 5461.895399988862,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.morton.nopw.veil.png",
+      "orig": "t800x600",
+      "mode": "morton",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 5195.502499991562,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.morton.pw.veil.png",
+      "orig": "t800x600",
+      "mode": "morton",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 5075.595899979817,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.pixel.nopw.veil.png",
+      "orig": "t800x600",
+      "mode": "pixel",
+      "tag": "nopw",
+      "pwd": false,
+      "ok": true,
+      "ms": 2137.325299991062,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    },
+    {
+      "sample": "t800x600.pixel.pw.veil.png",
+      "orig": "t800x600",
+      "mode": "pixel",
+      "tag": "pw",
+      "pwd": true,
+      "ok": true,
+      "ms": 1785.6746999896131,
+      "diff": 0,
+      "reason": "",
+      "note": "",
+      "size": [
+        800,
+        600
+      ],
+      "analysis": []
+    }
+  ],
+  "total": 50,
+  "passed": 50,
+  "failed": 0,
+  "seal_side": [
+    {
+      "sample": "montage.block.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.block.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.combo.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.combo.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.hilbert.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.hilbert.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.morton.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.morton.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.pixel.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "montage.pixel.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.block.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.block.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.combo.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.combo.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.hilbert.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.hilbert.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.morton.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.morton.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.pixel.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t1x1.pixel.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.block.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.block.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.combo.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.combo.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.hilbert.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.hilbert.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.morton.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.morton.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.pixel.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t333x217.pixel.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.block.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.block.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.combo.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.combo.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.hilbert.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.hilbert.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.morton.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.morton.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.pixel.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t640x480.pixel.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.block.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.block.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.combo.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.combo.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.hilbert.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.hilbert.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.morton.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.morton.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.pixel.nopw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    },
+    {
+      "sample": "t800x600.pixel.pw.veil.png",
+      "payload_same": true,
+      "meta_same": true
+    }
+  ]
+}

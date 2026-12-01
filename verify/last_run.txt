@@ -1,0 +1,62 @@
+样本目录：F:\deepseek\evo\imageveil\testdata\out
+原图目录：F:\deepseek\evo\imageveil\testdata
+样本数  ：50
+
+  sample                                    mode     size       pwd  diff_px   ms       result
+  --------------------------------------------------------------------------------------------
+  montage.block.nopw.veil.png               block    1300x660   -    0         2937     PASS  
+  montage.block.pw.veil.png                 block    1300x660   Y    0         1633     PASS  
+  montage.combo.nopw.veil.png               combo    1300x660   -    0         5913     PASS  
+  montage.combo.pw.veil.png                 combo    1300x660   Y    0         5005     PASS  
+  montage.hilbert.nopw.veil.png             hilbert  1300x660   -    0         24947    PASS  
+  montage.hilbert.pw.veil.png               hilbert  1300x660   Y    0         132503   PASS  
+  montage.morton.nopw.veil.png              morton   1300x660   -    0         22822    PASS  
+  montage.morton.pw.veil.png                morton   1300x660   Y    0         19532    PASS  
+  montage.pixel.nopw.veil.png               pixel    1300x660   -    0         3860     PASS  
+  montage.pixel.pw.veil.png                 pixel    1300x660   Y    0         3137     PASS  
+  t1x1.block.nopw.veil.png                  block    1x1        -    0         3        PASS  
+  t1x1.block.pw.veil.png                    block    1x1        Y    0         76       PASS  
+  t1x1.combo.nopw.veil.png                  combo    1x1        -    0         1        PASS  
+  t1x1.combo.pw.veil.png                    combo    1x1        Y    0         76       PASS  
+  t1x1.hilbert.nopw.veil.png                hilbert  1x1        -    0         1        PASS  
+  t1x1.hilbert.pw.veil.png                  hilbert  1x1        Y    0         77       PASS  
+  t1x1.morton.nopw.veil.png                 morton   1x1        -    0         1        PASS  
+  t1x1.morton.pw.veil.png                   morton   1x1        Y    0         76       PASS  
+  t1x1.pixel.nopw.veil.png                  pixel    1x1        -    0         2        PASS  
+  t1x1.pixel.pw.veil.png                    pixel    1x1        Y    0         75       PASS  
+  t333x217.block.nopw.veil.png              block    333x217    -    0         171      PASS  
+  t333x217.block.pw.veil.png                block    333x217    Y    0         193      PASS  
+  t333x217.combo.nopw.veil.png              combo    333x217    -    0         369      PASS  
+  t333x217.combo.pw.veil.png                combo    333x217    Y    0         388      PASS  
+  t333x217.hilbert.nopw.veil.png            hilbert  333x217    -    0         1099     PASS  
+  t333x217.hilbert.pw.veil.png              hilbert  333x217    Y    0         1159     PASS  
+  t333x217.morton.nopw.veil.png             morton   333x217    -    0         1092     PASS  
+  t333x217.morton.pw.veil.png               morton   333x217    Y    0         1101     PASS  
+  t333x217.pixel.nopw.veil.png              pixel    333x217    -    0         308      PASS  
+  t333x217.pixel.pw.veil.png                pixel    333x217    Y    0         322      PASS  
+  t640x480.block.nopw.veil.png              block    640x480    -    0         724      PASS  
+  t640x480.block.pw.veil.png                block    640x480    Y    0         563      PASS  
+  t640x480.combo.nopw.veil.png              combo    640x480    -    0         1685     PASS  
+  t640x480.combo.pw.veil.png                combo    640x480    Y    0         1453     PASS  
+  t640x480.hilbert.nopw.veil.png            hilbert  640x480    -    0         4878     PASS  
+  t640x480.hilbert.pw.veil.png              hilbert  640x480    Y    0         4740     PASS  
+  t640x480.morton.nopw.veil.png             morton   640x480    -    0         4907     PASS  
+  t640x480.morton.pw.veil.png               morton   640x480    Y    0         4638     PASS  
+  t640x480.pixel.nopw.veil.png              pixel    640x480    -    0         1347     PASS  
+  t640x480.pixel.pw.veil.png                pixel    640x480    Y    0         1214     PASS  
+  t800x600.block.nopw.veil.png              block    800x600    -    0         1147     PASS  
+  t800x600.block.pw.veil.png                block    800x600    Y    0         843      PASS  
+  t800x600.combo.nopw.veil.png              combo    800x600    -    0         2659     PASS  
+  t800x600.combo.pw.veil.png                combo    800x600    Y    0         2255     PASS  
+  t800x600.hilbert.nopw.veil.png            hilbert  800x600    -    0         5300     PASS  
+  t800x600.hilbert.pw.veil.png              hilbert  800x600    Y    0         5462     PASS  
+  t800x600.morton.nopw.veil.png             morton   800x600    -    0         5196     PASS  
+  t800x600.morton.pw.veil.png               morton   800x600    Y    0         5076     PASS  
+  t800x600.pixel.nopw.veil.png              pixel    800x600    -    0         2137     PASS  
+  t800x600.pixel.pw.veil.png                pixel    800x600    Y    0         1786     PASS  
+
+==============================================================================
+总计 50 张：PASS 50 / FAIL 0；总还原耗时 286.89 s（平均 5738 ms，最慢 montage.hilbert.pw.veil.png 132503 ms）
+seal 侧（用元数据参数复算密文）：密文逐字节一致 50/50，元数据一致 50/50
+
+结果已写入 F:\deepseek\evo\imageveil\verify\crosscheck_report.json

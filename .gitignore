@@ -1,0 +1,31 @@
+# 构建产物
+/target/
+/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# 测试过程产物（只保留 photos/ 与 mixed/ 两个基准集）
+/testdata/out/
+/testdata/acc/
+/testdata/shots/
+/testdata/batch-out/
+/testdata/batch-back/
+/testdata/mixed-out/
+/testdata/isolated/
+/testdata/veiled-open/
+/testdata/stress/
+/testdata/stress-out/
+/testdata/*.py
+/testdata/*.txt
+/testdata/*.png
+/testdata/*.json
+/verify/samples/
+
+# 杂项
+*.log
+*.pdb
+.DS_Store
+Thumbs.db
+test_ignore_probe.tmp

@@ -1,0 +1,22 @@
+[package]
+name = "imageveil"
+version = "0.3.0"
+edition = "2021"
+description = "ImageVeil - desktop image obfuscator (space-filling curves) with a built-in viewer"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow"] }
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp"] }
+png = "0.17"
+sha2 = "0.10"
+pbkdf2 = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+getrandom = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+codegen-units = 1
